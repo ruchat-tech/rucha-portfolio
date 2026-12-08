@@ -440,6 +440,62 @@ a{color:#1F1D1A}a:hover{color:#000}
 .hdr .navpill a:focus-visible{outline:2px solid #D9779F;outline-offset:2px}
 @media (max-width: 760px){.hdr{padding:16px 12px 0}.hdr .navpill{display:flex !important;max-width:calc(100vw - 24px);overflow-x:auto}.hdr .navpill a{min-height:40px;padding:0 14px;font-size:15px;white-space:nowrap}}
 @media (prefers-reduced-motion: reduce){.hx .hdr{transition:opacity .15s !important}.hx .hdr.hide{transform:none}}
+@media (max-width: 1024px){.hx .hero{padding:48px 40px 64px !important}}
+@media (max-width: 600px){.hx .hero{padding:28px 20px 56px !important;gap:32px !important}.hx .h1{font-size:44px !important}.hx .h1>span{gap:6px !important}.hx .badge{width:92px;height:92px}}
+.pr-mob{display:none}
+@media (max-width: 600px){
+.hx .pr-h{font-size:36px !important;line-height:1.08 !important}
+.hx .pr-sticky{padding:56px 20px 40px !important;gap:18px}
+.hx .pr-box{display:none}
+.hx .pr-pills li+li::before{width:10px;margin:0 2px}
+.hx .pr-pill{min-height:40px;padding:0 12px;font-size:15px}
+.hx .pr-pill .ic{font-size:16px}
+.hx .pr-cap{font-size:16px}
+.pr-mob{display:block;width:100%;max-width:420px;font-family:Manrope,system-ui,sans-serif;color:#161B2E}
+.pm-hint{margin:0 0 12px;text-align:center;font:400 13px 'Geist Mono',monospace;color:#8B8A86}
+.pm-list{display:flex;flex-direction:column;gap:8px}
+.pm-note{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;padding:12px 14px;border-radius:14px;background:#FFFFFF;border:1px solid #EFE8DD;box-shadow:0 10px 20px -16px rgba(22,27,46,.45);animation:pmIn .45s cubic-bezier(.2,0,0,1) both;animation-delay:var(--d)}
+.pm-note b{flex:none;width:76px;font-weight:600;font-size:13px;color:#8B8A86}
+.pm-note span{flex:1;font-size:15px;line-height:1.4}
+.pm-note em{flex:0 0 100%;margin-left:86px;margin-top:6px;font-style:normal;text-align:left;font:400 22px/1 Gloock,Georgia,serif;color:#2F7A43}
+.pm-note em small{display:inline;margin-left:8px;font:600 11px Manrope,sans-serif}
+.pm-note.keep{background:#FCF8F0;border-color:#E8A6C1}
+.pm-note.cut{opacity:.5;box-shadow:none}
+.pm-note.cut span{text-decoration:line-through;text-decoration-color:#E0457B;text-decoration-thickness:2px}
+.pm-more{margin:6px 0 0;text-align:center;font:400 13px 'Geist Mono',monospace;color:#8B8A86}
+@keyframes pmIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pm-card{padding:18px;border-radius:20px;background:#FFFFFF;border:1px solid #EFE8DD;box-shadow:0 20px 34px -24px rgba(22,27,46,.5);animation:pmIn .45s cubic-bezier(.2,0,0,1) both}
+.pm-card .pm-bar{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#8B8A86;margin-bottom:14px}
+.pm-card .pick{padding:4px 10px;border-radius:999px;background:#F2C9D9;font-weight:700;font-size:12px;color:#161B2E}
+.pm-card .row{display:flex;gap:14px;align-items:center}
+.pm-card .art{flex:none;width:112px;height:72px;border-radius:10px;background:linear-gradient(135deg,#161B2E 0%,#3A4160 55%,#E8A6C1 140%)}
+.pm-card h4{margin:0;font:400 22px Gloock,Georgia,serif}
+.pm-card p{margin:4px 0 0;font-size:14px;line-height:1.45;color:#4A5064}
+.pm-card .apr{margin-top:14px;padding:12px;border-radius:12px;background:#F7F2EA;font-size:14px;display:flex;justify-content:space-between}
+.pm-card .btns{display:flex;gap:8px;margin-top:14px}
+.pm-card .btns span{flex:1;text-align:center;padding:11px 0;border-radius:999px;border:1.5px solid #161B2E;font-weight:700;font-size:14px}
+.pm-card .btns span:first-child{background:#161B2E;color:#FFFFFF}
+.pm-card .ck{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #F1EBE3;font-size:15px;color:#4A5064}
+.pm-card .ck i{width:20px;height:20px;border-radius:50%;border:1.5px solid #CFC8BD;box-sizing:border-box;display:grid;place-items:center;font-style:normal;font-size:12px;color:#FFFFFF}
+.pm-card .ck.ok i{background:#161B2E;border-color:#161B2E}
+.pm-card .ck span{margin-left:auto;font-size:13px;color:#8B8A86}
+.pm-card .merge{display:block;margin-top:14px;text-align:center;padding:12px 0;border-radius:999px;background:#161B2E;color:#FFFFFF;font-weight:700;font-size:15px}
+.pm-card small.t{display:block;font-size:12px;color:#8B8A86}
+.pm-card h5{margin:4px 0 6px;font-size:17px;line-height:1.35}
+.hx .hero h1:first-of-type{font-size:24px !important}
+.hx .hero p{font-size:17px !important;line-height:1.6 !important}
+.hx .explore{font-size:17px !important;min-height:52px !important;padding:0 26px !important}
+.hx .ai-sec{padding:64px 0 80px}
+.hx .ai-tag{font-size:16px;padding:7px 16px}
+.hx .tv-card h3{font-size:26px}
+.hx .tv-card p{font-size:17px}
+.hx .tv-tag{font-size:17px;height:44px;padding:0 18px}
+.hx .ft-h{font-size:32px}
+.hx .ft-time{font-size:46px}
+.hx .ft-pill,.hx .ft-up{font-size:16px;height:48px;padding:0 20px}
+.hx .ft-ov{font-size:14px;padding:9px 16px}
+.hx .ft-base{font-size:14px}
+}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;display=swap">
 <style>html{scroll-behavior:smooth}body{margin:0}</style>
@@ -459,7 +515,7 @@ a{color:#1F1D1A}a:hover{color:#000}
 
 
 
-<div style="width: 100%; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 64px 72px 74px 120px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 48px; align-items: center">
+<div class="hero" style="width: 100%; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 64px 72px 74px 120px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 48px; align-items: center">
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 22px; position: relative">
 <div class="badge rise" onPointerEnter="{{cupHover}}" role="img" aria-label="Curious and caffeinated" style="--i: 2; color: {{body}}"><svg viewBox="0 0 132 132" aria-hidden="true"><defs><path id="badgeArc" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"></path></defs><text style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12.5px; letter-spacing: .18em; text-transform: uppercase" fill="currentColor"><textPath href="#badgeArc" textLength="308" lengthAdjust="spacing">Curious &amp; caffeinated · </textPath></text></svg><span class="badge-core" aria-hidden="true"><span class="badge-cup">☕</span></span></div>
 <h1 style="margin: 6px 0 0; font-family: 'Geist Mono', ui-monospace, monospace; font-weight: 400; font-size: 30px; line-height: 1.08; letter-spacing: -0.035em; display: flex; flex-direction: column; align-items: flex-start; gap: 2px"><span style="display: inline-flex; align-items: center; min-height: 1.1em; padding: 0px 10px 4px 0px"><span class="hw" lang="{{helloLang}}" title="{{helloName}}">{{hello}}</span><span class="caret" aria-hidden="true"></span></span></h1><h1 class="h1 rise" style="--i: 4; margin: 0; font-family: Gloock, Georgia, serif; font-weight: 400; font-size: 64px; line-height: 1.04; letter-spacing: -0.02em; width: 100%"><span style="display: flex; flex-direction: column; gap: 12px"><span>I'm Rucha.</span><span style="display: block; min-height: 2.04em"><span class="{{lineClass}}" style="letter-spacing: -0.88px; white-space: normal; text-wrap: balance; max-width: 100%">{{phrase}}</span></span></span></h1>
@@ -509,6 +565,12 @@ a{color:#1F1D1A}a:hover{color:#000}
 <sc-for list="{{prNotes}}" as="n" hint-placeholder-count="14"><div class="{{n.cls}}" style="{{n.style}}"><div class="pr-who">{{n.who}}</div><p><span class="pr-txt">{{n.text}}</span></p><div class="pr-met"><b>{{n.metric}}</b><span>{{n.ml}}</span></div></div></sc-for>
 <div class="{{prPrCls}}"><small>Handoff #214 · cardwise/compare</small><h5>Compare page: one #1 pick, plain-word APR, mobile tray</h5><sc-for list="{{prChecks}}" as="c" hint-placeholder-count="4"><div class="{{c.cls}}"><i>✓</i>{{c.label}}<span>{{c.meta}}</span></div></sc-for><span class="{{prMergeCls}}">{{prMergeLabel}}</span></div>
 </div>
+</div>
+<div class="pr-mob">
+<p class="pm-hint">Tap a stage to play it</p>
+<sc-if value="{{prM_list}}" hint-placeholder-val="{{true}}"><div class="pm-list"><sc-for list="{{prMList}}" as="m" hint-placeholder-count="8"><div class="{{m.cls}}" style="{{m.style}}"><b>{{m.who}}</b><span>{{m.text}}</span><sc-if value="{{m.met}}" hint-placeholder-val="{{false}}"><em>{{m.metric}}<small>{{m.ml}}</small></em></sc-if></div></sc-for><p class="pm-more">{{prMMore}}</p></div></sc-if>
+<sc-if value="{{prM_design}}" hint-placeholder-val="{{false}}"><div class="pm-card"><div class="pm-bar"><span>Cardwise · sample screen</span><span class="pick">Our #1 pick</span></div><div class="row"><span class="art"></span><div><h4>Atlas Rewards</h4><p>5× points on flights and hotels</p></div></div><div class="apr"><span>APR, in plain words</span><b>19.2% – 27.4%</b></div><div class="btns"><span>Apply now</span><span>Compare</span></div></div></sc-if>
+<sc-if value="{{prM_ship}}" hint-placeholder-val="{{false}}"><div class="pm-card"><small class="t">Handoff #214 · cardwise/compare</small><h5>Compare page: one #1 pick, plain-word APR, mobile tray</h5><sc-for list="{{prChecks}}" as="c" hint-placeholder-count="4"><div class="{{c.cls}}"><i>✓</i>{{c.label}}<span>{{c.meta}}</span></div></sc-for><span class="merge">{{prMergeLabel}}</span></div></sc-if>
 </div>
 <p class="pr-cap" aria-live="polite" style="color: {{body}}"><b>{{prCapB}}</b> {{prCapT}}</p>
 </div>
@@ -644,7 +706,7 @@ class Component extends DCLogic {
     let reduce = false;
     try { reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
     const de = document.scrollingElement || document.documentElement;
-    const mode = (!reduce && vh < 1400 && de.scrollHeight > vh + 400) ? 'scroll' : 'auto';
+    const mode = (!reduce && vh < 1400 && (window.innerWidth || 1440) > 600 && de.scrollHeight > vh + 400) ? 'scroll' : 'auto';
     let st, sub, head;
     if (mode === 'scroll') {
       if (this.prAuto) { clearInterval(this.prAuto); this.prAuto = null; }
@@ -718,6 +780,11 @@ class Component extends DCLogic {
       ['Ship.', 'Reviewed with engineering, tested on staging, live.'],
       ['Measure.', 'Every ask comes back as a number.']
     ];
+    const mOrder = order.map((i) => N[i]);
+    let prMList = [], prMMore = '';
+    if (st === 0) { prMList = mOrder.slice(0, 8).map((n, k) => ({ who: n[0], text: n[1], cls: 'pm-note', style: '--d: ' + (k * 60) + 'ms', met: false })); prMMore = '+6 more asks'; }
+    else if (st === 1) { prMList = mOrder.map((n, k) => ({ who: n[0], text: n[1], cls: 'pm-note' + (n[2] ? ' keep' : ' cut'), style: '--d: ' + (k * 30) + 'ms', met: false })); prMMore = '6 of 14 move the numbers'; }
+    else if (st === 4) { prMList = N.filter((n) => n[2]).map((n, k) => ({ who: n[0], text: n[1], cls: 'pm-note keep', style: '--d: ' + (k * 80) + 'ms', met: true, metric: n[8], ml: n[9] })); prMMore = 'Sample numbers'; }
     const pills = [['👂', 'Listen'], ['🧠', 'Think'], ['✏️', 'Design & Prototype'], ['✅', 'Ship'], ['📊', 'Measure']];
     const ck = [['Design review', 'RT'], ['Dev review', '2 approvals'], ['Checks', '64 / 64'], ['Staging QA', 'passed']];
     return {
@@ -736,7 +803,8 @@ class Component extends DCLogic {
       prChecks: ck.map((c, i) => ({ label: c[0], meta: c[1], cls: 'pr-ck' + (i < checks ? ' ok' : '') })),
       prMergeCls: 'pr-merge' + (merged ? ' ok' : ''),
       prMergeLabel: merged ? 'Merged ✓' : 'Merge → production',
-      prCapB: caps[st][0], prCapT: caps[st][1]
+      prCapB: caps[st][0], prCapT: caps[st][1],
+      prMList, prMMore, prM_list: st === 0 || st === 1 || st === 4, prM_design: st === 2, prM_ship: st === 3
     };
   }
   ftVals() {
